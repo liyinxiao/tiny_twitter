@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f5f8fa;
+    color: #14171a;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #e1e8ed;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #1da1f2;
+    font-size: 28px;
+}
+
+.tweet-form {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tweet-form h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #14171a;
+}
+
+.tweet-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tweet-form input[type="text"] {
+    padding: 12px 15px;
+    border: 1px solid #e1e8ed;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.tweet-form input[type="text"]:focus {
+    border-color: #1da1f2;
+}
+
+.tweet-form textarea {
+    padding: 12px 15px;
+    border: 1px solid #e1e8ed;
+    border-radius: 15px;
+    font-size: 16px;
+    resize: vertical;
+    min-height: 100px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.tweet-form textarea:focus {
+    border-color: #1da1f2;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.char-hint {
+    color: #657786;
+    font-size: 14px;
+}
+
+.tweet-form button {
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.tweet-form button:hover {
+    background-color: #1991db;
+}
+
+.timeline h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #14171a;
+}
+
+.tweet {
+    background: white;
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tweet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.username {
+    font-weight: bold;
+    color: #14171a;
+}
+
+.timestamp {
+    color: #657786;
+    font-size: 14px;
+}
+
+.tweet-content {
+    color: #14171a;
+    word-wrap: break-word;
+}
+
+.no-tweets {
+    text-align: center;
+    color: #657786;
+    padding: 40px 20px;
+    background: white;
+    border-radius: 15px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .tweet-form,
+    .tweet {
+        border-radius: 0;
+    }
+}
